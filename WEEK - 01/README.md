@@ -1,4 +1,3 @@
-# Project Title:
 # Student Course Management and Learning Progress Tracking System
 
 ## 1. Project Overview
